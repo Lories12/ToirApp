@@ -1,0 +1,16 @@
+<Window x:Class="Work.Views.Dialogs.MaterialCardDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Материал" Height="460" Width="560" WindowStartupLocation="CenterOwner">
+    <DockPanel Margin="24">
+        <TextBlock DockPanel.Dock="Top" Text="Карточка материала" FontSize="22" FontWeight="SemiBold" Margin="0,0,0,18" />
+        <StackPanel>
+            <TextBlock Text="Наименование" /><TextBox Text="{Binding Name}" IsReadOnly="True" Margin="0,4,0,12" />
+            <TextBlock Text="Артикул" /><TextBox Text="{Binding Code}" IsReadOnly="True" Margin="0,4,0,12" />
+            <TextBlock Text="Единица измерения" /><TextBox Text="{Binding Unit}" IsReadOnly="True" Margin="0,4,0,12" />
+            <TextBlock Text="Текущий остаток" /><TextBlock Text="{Binding StockBalance}" FontSize="20" Margin="0,4,0,12" />
+            <TextBlock Text="Минимальный остаток" /><TextBlock Text="{Binding MinimumBalance}" Margin="0,4,0,18" />
+            <Button Content="Запросить пополнение" HorizontalAlignment="Right" Padding="14,7" />
+        </StackPanel>
+    </DockPanel>
+</Window>

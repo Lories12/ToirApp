@@ -1,0 +1,16 @@
+﻿<Window x:Class="Work.Views.Windows.ReportPreviewWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Предварительный просмотр отчёта" Height="760" Width="1100" WindowStartupLocation="CenterOwner">
+    <DockPanel Margin="20">
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,16">
+            <TextBlock Text="Предварительный просмотр отчёта" FontSize="22" FontWeight="SemiBold" VerticalAlignment="Center" />
+            <Button Content="Экспорт в PDF" Margin="20,0,0,0" Padding="12,6" />
+            <Button Content="Экспорт в Excel" Margin="8,0,0,0" Padding="12,6" />
+        </StackPanel>
+        <TabControl>
+            <TabItem Header="Таблица"><DataGrid IsReadOnly="True" AutoGenerateColumns="True" /></TabItem>
+            <TabItem Header="Графики"><Grid /></TabItem>
+        </TabControl>
+    </DockPanel>
+</Window>

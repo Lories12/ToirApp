@@ -1,0 +1,55 @@
+<Window x:Class="Work.Views.Windows.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ТОиР-Проф — рабочее место мастера" Height="900" Width="1500" MinHeight="768" MinWidth="1366"
+        WindowStartupLocation="CenterScreen">
+    <Grid Background="{StaticResource CanvasBrush}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="244" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="76" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Border Grid.RowSpan="2" Background="{StaticResource SidebarBrush}">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Top" Margin="22,24,18,30">
+                    <TextBlock Text="ТОиР-ПРОФ" Foreground="White" FontSize="20" FontWeight="Bold" />
+                    <TextBlock Text="Управление обслуживанием" Foreground="{StaticResource SidebarMutedBrush}" FontSize="11" Margin="0,4,0,0" />
+                </StackPanel>
+                <StackPanel Margin="12,0">
+                    <TextBlock Text="РАБОЧЕЕ МЕСТО" Foreground="#FF7893A2" FontSize="10" FontWeight="Bold" Margin="12,0,0,8" />
+                    <Button x:Name="DashboardButton" Content="▦   Обзор" Style="{StaticResource NavigationButtonStyle}" Margin="0,2" />
+                    <Button x:Name="EquipmentButton" Content="▦   Оборудование" Style="{StaticResource NavigationButtonStyle}" Margin="0,2" />
+                    <Button x:Name="WorkOrdersButton" Content="▤   Заявки" Style="{StaticResource NavigationButtonStyle}" Margin="0,2" />
+                    <Button x:Name="ScheduleButton" Content="◷   График ТО" Style="{StaticResource NavigationButtonStyle}" Margin="0,2" />
+                    <Button x:Name="TeamsButton" Content="♧   Бригады" Style="{StaticResource NavigationButtonStyle}" Margin="0,2" />
+                    <Button x:Name="MaterialsButton" Content="▧   Материалы" Style="{StaticResource NavigationButtonStyle}" Margin="0,2" />
+                    <Button x:Name="ReportsButton" Content="▥   Отчёты" Style="{StaticResource NavigationButtonStyle}" Margin="0,2" />
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <Border Grid.Column="1" Grid.Row="0" Background="White" BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,0,0,1" Padding="28,0">
+            <Grid>
+                <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock Text="Рабочее место мастера" FontSize="16" FontWeight="SemiBold" />
+                    <TextBlock Text="Механосборочный цех · смена 1" Style="{StaticResource MutedTextStyle}" FontSize="11" Margin="0,3,0,0" />
+                </StackPanel>
+                <Border Grid.Column="1" Background="#FFF0F8F4" CornerRadius="16" Padding="12,7" VerticalAlignment="Center" Margin="0,0,16,0">
+                    <StackPanel Orientation="Horizontal">
+                        <Ellipse Width="8" Height="8" Fill="{StaticResource SuccessBrush}" VerticalAlignment="Center" Margin="0,0,8,0" />
+                        <TextBlock Text="Подключено · онлайн" Foreground="#FF246A4C" FontSize="11" />
+                    </StackPanel>
+                </Border>
+                <Button x:Name="NotificationsButton" Grid.Column="1" Style="{StaticResource SecondaryButtonStyle}" Content="Уведомления" VerticalAlignment="Center" Margin="0,0,12,0" />
+                <Button x:Name="ProfileButton" Grid.Column="2" Content="Иванов И.И.  ▾" Style="{StaticResource SecondaryButtonStyle}" VerticalAlignment="Center" />
+            </Grid>
+        </Border>
+
+        <Frame x:Name="PageFrame" Grid.Column="1" Grid.Row="1" Margin="0" NavigationUIVisibility="Hidden" />
+    </Grid>
+</Window>

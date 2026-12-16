@@ -1,0 +1,22 @@
+﻿using System.Windows;
+using ToirPro.Desktop.ViewModels;
+
+namespace ToirPro.Desktop.Views.Windows;
+
+public sealed class LoginWindow : Window
+{
+    public LoginWindow(LoginWindowViewModel viewModel)
+    {
+        DataContext = viewModel;
+    }
+}
+
+public sealed class MainWindow : Window { }
+
+public sealed class EquipmentCardWindow : Window { }
+
+public sealed class WorkOrderCardWindow : Window { }
+
+public sealed class PhotoViewerWindow : Window { }
+
+public sealed class ReportPreviewWindow : Window { }

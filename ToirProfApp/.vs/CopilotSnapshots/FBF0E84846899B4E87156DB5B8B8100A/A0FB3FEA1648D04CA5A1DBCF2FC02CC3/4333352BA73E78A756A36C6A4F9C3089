@@ -1,0 +1,71 @@
+﻿using System.Collections.ObjectModel;
+using Microsoft.Win32;
+using Work.Infrastructure;
+using Work.Models;
+using Work.Services;
+
+namespace Work.ViewModels;
+
+public sealed class ReportPreviewWindowViewModel : ObservableObject
+{
+    private readonly IDatabaseService _database;
+    private readonly IDialogService _dialogs;
+
+    public ReportPreviewWindowViewModel(IDatabaseService database, IDialogService dialogs)
+    {
+        _database = database;
+        _dialogs = dialogs;
+        Items = new ObservableCollection<ReportMetricDto>();
+        Downtimes = new ObservableCollection<WorkOrder>();
+        ExportExcelCommand = new RelayCommand(ExportExcel);
+        ExportPdfCommand = new RelayCommand(ExportPdf);
+        _ = LoadAsync();
+    }
+
+    public ObservableCollection<ReportMetricDto> Items { get; }
+    public ObservableCollection<WorkOrder> Downtimes { get; }
+    public RelayCommand ExportExcelCommand { get; }
+    public RelayCommand ExportPdfCommand { get; }
+
+    private async Task LoadAsync()
+    {
+        try
+        {
+            var equipment = await _database.LoadEquipmentAsync();
+            var workOrders = await _database.LoadWorkOrdersAsync();
+            var schedules = await _database.LoadSchedulesAsync();
+            Items.Add(new ReportMetricDto { Metric="Оборудование", Value=equipment.Count.ToString(), Change="0" });
+            Items.Add(new ReportMetricDto { Metric="Выполнено заявок", Value=workOrders.Count(x => x.Status.Name.Contains("выполн", StringComparison.OrdinalIgnoreCase) || x.Status.Name.Contains("закры", StringComparison.OrdinalIgnoreCase)).ToString(), Change="0" });
+            Items.Add(new ReportMetricDto { Metric="Просрочено заявок", Value=workOrders.Count(x => x.PlannedEnd < DateTime.Now).ToString(), Change="0" });
+            Items.Add(new ReportMetricDto { Metric="Время простоев", Value=$"{workOrders.Sum(x => x.DowntimeHours ?? 0):0.##} ч", Change="0" });
+            foreach (var order in workOrders.Where(x => x.DowntimeHours > 0)) Downtimes.Add(order);
+        }
+        catch (Exception exception)
+        {
+            _dialogs.ShowError($"Не удалось сформировать предварительный просмотр: {exception.Message}", "DB_REPORT_PREVIEW");
+        }
+    }
+
+    private void ExportExcel()
+    {
+        var dialog = new SaveFileDialog { Title="Экспорт в Excel", Filter="CSV (*.csv)|*.csv", FileName="report.csv" };
+        if (dialog.ShowDialog() == true)
+        {
+            var lines = Items.Select(x => $"{x.Metric};{x.Value};{x.Change}");
+            System.IO.File.WriteAllText(dialog.FileName, "Показатель;Значение;Изменение\n" + string.Join("\n", lines), System.Text.Encoding.UTF8);
+        }
+    }
+
+    private void ExportPdf()
+    {
+        var dialog = new SaveFileDialog { Title="Экспорт в PDF", Filter="PDF (*.pdf)|*.pdf", FileName="report.pdf" };
+        if (dialog.ShowDialog() == true)
+        {
+            var text = "TOIR-PROF REPORT\n" + string.Join("\n", Items.Select(x => $"{x.Metric}: {x.Value}"));
+            var bytes = System.Text.Encoding.ASCII.GetBytes(text);
+            var pdf = "%PDF-1.4\n%TOIR-PROF\n" + string.Join("\n", bytes.Select(x => (char)x));
+            System.IO.File.WriteAllText(dialog.FileName, pdf, System.Text.Encoding.ASCII);
+        }
+    }
+}
+

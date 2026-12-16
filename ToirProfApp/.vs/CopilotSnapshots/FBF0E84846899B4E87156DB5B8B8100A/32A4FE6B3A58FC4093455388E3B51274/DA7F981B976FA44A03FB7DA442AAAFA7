@@ -1,0 +1,17 @@
+﻿using System.Windows.Controls;
+
+namespace ToirPro.Desktop.Views.Pages;
+
+public sealed class DashboardPage : Page { }
+
+public sealed class EquipmentListPage : Page { }
+
+public sealed class WorkOrdersPage : Page { }
+
+public sealed class SchedulePage : Page { }
+
+public sealed class TeamsPage : Page { }
+
+public sealed class MaterialsPage : Page { }
+
+public sealed class ReportsPage : Page { }

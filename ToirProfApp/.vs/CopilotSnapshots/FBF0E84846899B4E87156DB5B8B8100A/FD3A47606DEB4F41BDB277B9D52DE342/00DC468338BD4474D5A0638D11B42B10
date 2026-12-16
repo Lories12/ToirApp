@@ -1,0 +1,109 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Work.Models;
+
+namespace Work.Services;
+
+public sealed class DatabaseService : IDatabaseService
+{
+    public async Task<IReadOnlyList<Equipment>> LoadEquipmentAsync()
+    {
+        await using var context = new DBContext();
+        return await context.Equipment
+            .AsNoTracking()
+            .Include(x => x.Model)
+            .Include(x => x.Status)
+            .Include(x => x.Workshop)
+            .Where(x => !x.IsDeleted)
+            .OrderBy(x => x.InventoryNumber)
+            .ToListAsync();
+    }
+
+    public async Task<IReadOnlyList<Workshop>> LoadWorkshopsAsync()
+    {
+        await using var context = new DBContext();
+        return await context.Workshops.AsNoTracking().OrderBy(x => x.Name).ToListAsync();
+    }
+
+    public async Task<IReadOnlyList<EquipmentStatus>> LoadEquipmentStatusesAsync()
+    {
+        await using var context = new DBContext();
+        return await context.EquipmentStatuses.AsNoTracking().OrderBy(x => x.Name).ToListAsync();
+    }
+
+    public async Task<IReadOnlyList<EquipmentModel>> LoadEquipmentModelsAsync()
+    {
+        await using var context = new DBContext();
+        return await context.EquipmentModels.AsNoTracking().OrderBy(x => x.Name).ToListAsync();
+    }
+
+    public async Task<IReadOnlyList<WorkOrder>> LoadWorkOrdersAsync()
+    {
+        await using var context = new DBContext();
+        return await context.WorkOrders
+            .AsNoTracking()
+            .Include(x => x.Equipment)
+            .Include(x => x.Status)
+            .Include(x => x.MaintenanceType)
+            .Include(x => x.WorkOrderAssignment)
+            .ThenInclude(x => x.Team)
+            .OrderByDescending(x => x.CreatedAt)
+            .ToListAsync();
+    }
+
+    public async Task<IReadOnlyList<MaintenanceSchedule>> LoadSchedulesAsync()
+    {
+        await using var context = new DBContext();
+        return await context.MaintenanceSchedules
+            .AsNoTracking()
+            .Include(x => x.Equipment)
+            .Include(x => x.MaintenanceType)
+            .Include(x => x.Team)
+            .OrderBy(x => x.PlannedDate)
+            .ToListAsync();
+    }
+
+    public async Task<IReadOnlyList<RepairTeam>> LoadTeamsAsync()
+    {
+        await using var context = new DBContext();
+        return await context.RepairTeams
+            .AsNoTracking()
+            .Include(x => x.Specialization)
+            .Include(x => x.Workshop)
+            .Include(x => x.Users)
+            .Include(x => x.WorkOrderAssignments)
+            .Where(x => x.IsActive)
+            .OrderBy(x => x.Name)
+            .ToListAsync();
+    }
+
+    public async Task<IReadOnlyList<TeamSpecialization>> LoadTeamSpecializationsAsync()
+    {
+        await using var context = new DBContext();
+        return await context.TeamSpecializations.AsNoTracking().OrderBy(x => x.Name).ToListAsync();
+    }
+
+    public async Task<IReadOnlyList<Material>> LoadMaterialsAsync()
+    {
+        await using var context = new DBContext();
+        return await context.Materials
+            .AsNoTracking()
+            .Include(x => x.Unit)
+            .Include(x => x.Warehouse)
+            .Where(x => x.IsActive)
+            .OrderBy(x => x.Name)
+            .ToListAsync();
+    }
+
+    public async Task<IReadOnlyList<Warehouse>> LoadWarehousesAsync()
+    {
+        await using var context = new DBContext();
+        return await context.Warehouses.AsNoTracking().OrderBy(x => x.Name).ToListAsync();
+    }
+
+    public async Task SaveEquipmentAsync(Equipment equipment)
+    {
+        await using var context = new DBContext();
+        context.Equipment.Add(equipment);
+        await context.SaveChangesAsync();
+    }
+}

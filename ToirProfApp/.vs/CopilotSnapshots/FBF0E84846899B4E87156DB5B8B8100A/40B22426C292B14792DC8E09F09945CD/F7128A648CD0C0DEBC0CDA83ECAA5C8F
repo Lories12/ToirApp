@@ -1,0 +1,26 @@
+﻿using System.Data;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Storage;
+using Work.Models;
+
+await using var context = new DBContext();
+await context.Database.OpenConnectionAsync();
+await using var transaction = await context.Database.BeginTransactionAsync(IsolationLevel.ReadCommitted);
+await context.Database.ExecuteSqlRawAsync("SET TRANSACTION READ ONLY");
+var connection = context.Database.GetDbConnection();
+await using var command = connection.CreateCommand();
+command.Transaction = transaction.GetDbTransaction();
+command.CommandText = "SELECT r.code, r.name, COUNT(u.id), COUNT(u.id) FILTER (WHERE u.is_active), COUNT(u.id) FILTER (WHERE u.is_active AND u.workshop_id IS NOT NULL) FROM roles r LEFT JOIN users u ON u.role_id = r.id GROUP BY r.id, r.code, r.name ORDER BY r.id";
+await using (var reader = await command.ExecuteReaderAsync())
+{
+    while (await reader.ReadAsync())
+        Console.WriteLine($"ROLE|{reader.GetString(0)}|{reader.GetString(1)}|{reader.GetInt64(2)}|{reader.GetInt64(3)}|{reader.GetInt64(4)}");
+}
+
+command.CommandText = "SELECT c.relname, t.tgname, pg_get_triggerdef(t.oid), pg_get_functiondef(t.tgfoid) FROM pg_trigger t JOIN pg_class c ON c.oid = t.tgrelid JOIN pg_namespace n ON n.oid = c.relnamespace WHERE n.nspname = current_schema() AND NOT t.tgisinternal AND c.relname IN ('work_orders', 'maintenance_schedule') ORDER BY c.relname, t.tgname";
+await using (var reader = await command.ExecuteReaderAsync())
+{
+    while (await reader.ReadAsync())
+        Console.WriteLine($"TRIGGER|{reader.GetString(0)}|{reader.GetString(1)}|{reader.GetString(2)}|{reader.GetString(3)}");
+}
+await transaction.RollbackAsync();

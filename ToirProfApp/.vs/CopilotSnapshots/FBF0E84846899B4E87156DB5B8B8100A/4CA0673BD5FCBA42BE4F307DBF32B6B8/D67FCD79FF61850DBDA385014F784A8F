@@ -1,0 +1,11 @@
+﻿<Window x:Class="Work.Views.Dialogs.ProfileDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Профиль" SizeToContent="WidthAndHeight" Width="420" WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <StackPanel Margin="24">
+        <TextBlock Text="Профиль пользователя" FontSize="22" FontWeight="SemiBold" Margin="0,0,0,18" />
+        <TextBlock Text="Имя" /><TextBox Text="{Binding DisplayName}" Margin="0,5,0,12" IsReadOnly="True" />
+        <TextBlock Text="Электронная почта" /><TextBox Text="{Binding Email}" Margin="0,5,0,20" IsReadOnly="True" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"><Button Content="Сменить пароль" Padding="12,7" Margin="0,0,8,0" /><Button Content="Выйти" Padding="14,7" /></StackPanel>
+    </StackPanel>
+</Window>

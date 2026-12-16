@@ -1,0 +1,55 @@
+﻿namespace ToirPro.Desktop.ViewModels;
+
+public sealed class LoginWindowViewModel { }
+
+public sealed class MainWindowViewModel { }
+
+public sealed class EquipmentCardWindowViewModel { }
+
+public sealed class WorkOrderCardWindowViewModel { }
+
+public sealed class PhotoViewerWindowViewModel { }
+
+public sealed class ReportPreviewWindowViewModel { }
+
+public sealed class DashboardPageViewModel { }
+
+public sealed class EquipmentListPageViewModel { }
+
+public sealed class WorkOrdersPageViewModel { }
+
+public sealed class SchedulePageViewModel { }
+
+public sealed class TeamsPageViewModel { }
+
+public sealed class MaterialsPageViewModel { }
+
+public sealed class ReportsPageViewModel { }
+
+public sealed class ChangePasswordDialogViewModel { }
+
+public sealed class ProfileDialogViewModel { }
+
+public sealed class EquipmentEditDialogViewModel { }
+
+public sealed class ChangeStatusDialogViewModel { }
+
+public sealed class WorkOrderCreateDialogViewModel { }
+
+public sealed class AssignTeamDialogViewModel { }
+
+public sealed class MaterialWriteOffDialogViewModel { }
+
+public sealed class CloseWorkOrderDialogViewModel { }
+
+public sealed class CancelWorkOrderDialogViewModel { }
+
+public sealed class ScheduleEntryDialogViewModel { }
+
+public sealed class MaterialCardDialogViewModel { }
+
+public sealed class MaterialOrderRequestDialogViewModel { }
+
+public sealed class ConfirmDialogViewModel { }
+
+public sealed class ErrorDialogViewModel { }

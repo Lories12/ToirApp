@@ -1,0 +1,12 @@
+﻿<Page x:Class="Work.Views.Pages.MaterialsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Материалы">
+    <DockPanel Margin="24">
+        <StackPanel DockPanel.Dock="Top" Margin="0,0,0,16">
+            <TextBlock Text="Склад материалов" FontSize="26" FontWeight="SemiBold" Margin="0,0,0,14" />
+            <WrapPanel><TextBox Width="260" Height="34" ToolTip="Поиск материалов" /><ComboBox Width="180" Height="34" Margin="8,0" ToolTip="Склад" /></WrapPanel>
+        </StackPanel>
+        <DataGrid IsReadOnly="True" AutoGenerateColumns="True" />
+    </DockPanel>
+</Page>

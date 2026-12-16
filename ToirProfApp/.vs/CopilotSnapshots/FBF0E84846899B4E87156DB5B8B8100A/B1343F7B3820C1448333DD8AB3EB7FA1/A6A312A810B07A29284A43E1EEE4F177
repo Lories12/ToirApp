@@ -1,0 +1,11 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Color x:Key="StatusColor.New">#FF1976D2</Color>
+    <Color x:Key="StatusColor.InProgress">#FFF9A825</Color>
+    <Color x:Key="StatusColor.Completed">#FF388E3C</Color>
+    <Color x:Key="StatusColor.Cancelled">#FF757575</Color>
+    <Color x:Key="PriorityColor.Low">#FF388E3C</Color>
+    <Color x:Key="PriorityColor.Normal">#FF1976D2</Color>
+    <Color x:Key="PriorityColor.High">#FFEF6C00</Color>
+    <Color x:Key="PriorityColor.Critical">#FFC62828</Color>
+</ResourceDictionary>

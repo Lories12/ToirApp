@@ -1,0 +1,13 @@
+﻿using System.Windows.Controls;
+
+namespace ToirPro.Desktop.Views.Controls;
+
+public sealed class NotificationsPopup : UserControl;
+
+public sealed class StatusBadge : UserControl;
+
+public sealed class PriorityBadge : UserControl;
+
+public sealed class ConnectionIndicator : UserControl;
+
+public sealed class LoadingOverlay : UserControl;

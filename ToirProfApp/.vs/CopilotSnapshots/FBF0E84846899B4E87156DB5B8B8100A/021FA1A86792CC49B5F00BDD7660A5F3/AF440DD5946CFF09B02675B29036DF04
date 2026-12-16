@@ -1,0 +1,27 @@
+﻿<Page x:Class=
+      "Work.Views.Pages.TeamsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Бригады">
+    <DockPanel Margin="28">
+        <StackPanel DockPanel.Dock="Top" Margin="0,0,0,16">
+            <TextBlock Text="Бригады и загрузка" Style="{StaticResource PageTitleStyle}" Margin="0,0,0,14" />
+            <WrapPanel>
+                <DatePicker Width="180" ToolTip="Дата загрузки" Margin="0,0,8,0" />
+                <ComboBox Width="220" ToolTip="Специализация" Margin="0,0,8,0" />
+                <Button Content="Назначить бригаду" Command="{Binding OpenAssignmentCommand}" />
+            </WrapPanel>
+        </StackPanel>
+        <Border Style="{StaticResource PanelStyle}" Padding="0">
+            <DataGrid ItemsSource="{Binding Items}">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Бригада" Binding="{Binding Name}" Width="180" />
+                    <DataGridTextColumn Header="Специализация" Binding="{Binding Specialization}" Width="2*" />
+                    <DataGridTextColumn Header="Состав" Binding="{Binding MemberCount}" Width="100" />
+                    <DataGridTextColumn Header="Активные заявки" Binding="{Binding ActiveWorkOrders}" Width="150" />
+                    <DataGridTextColumn Header="Загрузка" Binding="{Binding LoadPercent}" Width="120" />
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+    </DockPanel>
+</Page>

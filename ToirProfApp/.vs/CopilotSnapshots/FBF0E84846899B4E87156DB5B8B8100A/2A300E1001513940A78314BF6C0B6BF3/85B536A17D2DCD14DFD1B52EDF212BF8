@@ -1,0 +1,31 @@
+﻿using System.IO.Compression;
+using System.Text;
+using Work.Services;
+
+[STAThread]
+static void Main()
+{
+    var folder = Path.Combine(AppContext.BaseDirectory, "generated");
+    Directory.CreateDirectory(folder);
+    var rows = new[] { ("Заявки", "12", "0"), ("Выполнено", "7", "1") };
+    var excel = Path.Combine(folder, "check.xlsx");
+    var pdf = Path.Combine(folder, "check.pdf");
+    ReportExportService.ExportExcel(excel, rows);
+    ReportExportService.ExportPdf(pdf, "Проверка отчёта", rows);
+
+    using (var archive = ZipFile.OpenRead(excel))
+    {
+        if (archive.GetEntry("xl/worksheets/sheet1.xml") is null)
+            throw new InvalidDataException("XLSX worksheet missing");
+        using var reader = new StreamReader(archive.GetEntry("xl/worksheets/sheet1.xml")!.Open());
+        if (!reader.ReadToEnd().Contains("Заявки", StringComparison.Ordinal))
+            throw new InvalidDataException("XLSX data missing");
+    }
+
+    var pdfBytes = File.ReadAllBytes(pdf);
+    var pdfHeader = Encoding.ASCII.GetString(pdfBytes, 0, 8);
+    var pdfTail = Encoding.ASCII.GetString(pdfBytes, pdfBytes.Length - 6, 6);
+    if (pdfHeader != "%PDF-1.4" || pdfTail != "%%EOF\n")
+        throw new InvalidDataException("PDF structure missing");
+    Console.WriteLine($"XLSX valid: {new FileInfo(excel).Length} bytes; PDF valid header/footer: {new FileInfo(pdf).Length} bytes");
+}

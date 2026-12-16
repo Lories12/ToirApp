@@ -1,0 +1,30 @@
+﻿using System.Windows;
+using Work.ViewModels;
+using Work.Views.Pages;
+
+namespace Work.Views.Windows;
+
+public partial class MainWindow : Window
+{
+    public MainWindow(
+        MainWindowViewModel viewModel,
+        DashboardPage dashboardPage,
+        EquipmentListPage equipmentListPage,
+        WorkOrdersPage workOrdersPage,
+        SchedulePage schedulePage,
+        TeamsPage teamsPage,
+        MaterialsPage materialsPage,
+        ReportsPage reportsPage)
+    {
+        InitializeComponent();
+        DataContext = viewModel;
+        PageFrame.Content = dashboardPage;
+        DashboardButton.Click += (_, _) => PageFrame.Content = dashboardPage;
+        EquipmentButton.Click += (_, _) => PageFrame.Content = equipmentListPage;
+        WorkOrdersButton.Click += (_, _) => PageFrame.Content = workOrdersPage;
+        ScheduleButton.Click += (_, _) => PageFrame.Content = schedulePage;
+        TeamsButton.Click += (_, _) => PageFrame.Content = teamsPage;
+        MaterialsButton.Click += (_, _) => PageFrame.Content = materialsPage;
+        ReportsButton.Click += (_, _) => PageFrame.Content = reportsPage;
+    }
+}

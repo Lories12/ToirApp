@@ -1,0 +1,31 @@
+﻿using System.Windows;
+
+namespace ToirPro.Desktop.Views.Dialogs;
+
+public sealed class ChangePasswordDialog : Window { }
+
+public sealed class ProfileDialog : Window { }
+
+public sealed class EquipmentEditDialog : Window { }
+
+public sealed class ChangeStatusDialog : Window { }
+
+public sealed class WorkOrderCreateDialog : Window { }
+
+public sealed class AssignTeamDialog : Window { }
+
+public sealed class MaterialWriteOffDialog : Window { }
+
+public sealed class CloseWorkOrderDialog : Window { }
+
+public sealed class CancelWorkOrderDialog : Window { }
+
+public sealed class ScheduleEntryDialog : Window { }
+
+public sealed class MaterialCardDialog : Window { }
+
+public sealed class MaterialOrderRequestDialog : Window { }
+
+public sealed class ConfirmDialog : Window { }
+
+public sealed class ErrorDialog : Window { }

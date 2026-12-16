@@ -1,0 +1,45 @@
+﻿<Page x:Class="Work.Views.Pages.ReportsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Отчёты">
+    <Grid Margin="28">
+        <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+        <StackPanel Margin="0,0,0,20"><TextBlock Text="Отчёты по цеху" Style="{StaticResource PageTitleStyle}" /><TextBlock Text="Анализ заявок, простоев и использования материалов" Style="{StaticResource MutedTextStyle}" Margin="0,5,0,0" /></StackPanel>
+        <Border Grid.Row="1" Style="{StaticResource PanelStyle}" Padding="16" Margin="0,0,0,16">
+            <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="1.5*" /><ColumnDefinition Width="1*" /><ColumnDefinition Width="1*" /><ColumnDefinition Width="1.1*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+                <ComboBox ItemsSource="{Binding ReportTypes}" ToolTip="Тип отчёта" Margin="0,0,10,0" />
+                <DatePicker Grid.Column="1" Margin="0,0,10,0" />
+                <DatePicker Grid.Column="2" Margin="0,0,10,0" />
+                <ComboBox Grid.Column="3" ItemsSource="{Binding Workshops}" DisplayMemberPath="Name" ToolTip="Цех" Margin="0,0,10,0" />
+                <Button Grid.Column="4" Content="Сформировать" Command="{Binding GenerateCommand}" />
+            </Grid>
+        </Border>
+        <UniformGrid Grid.Row="2" Columns="4" Margin="0,0,0,16">
+            <Border Style="{StaticResource SummaryCardStyle}"><StackPanel><TextBlock Text="Оборудование" Style="{StaticResource MutedTextStyle}" /><TextBlock Text="{Binding EquipmentCount}" FontSize="22" FontWeight="SemiBold" Margin="0,5,0,0" /></StackPanel></Border>
+            <Border Style="{StaticResource SummaryCardStyle}"><StackPanel><TextBlock Text="Заявки за период" Style="{StaticResource MutedTextStyle}" /><TextBlock Text="{Binding WorkOrdersInPeriod}" FontSize="22" FontWeight="SemiBold" Margin="0,5,0,0" /></StackPanel></Border>
+            <Border Style="{StaticResource SummaryCardStyle}"><StackPanel><TextBlock Text="Время простоев" Style="{StaticResource MutedTextStyle}" /><TextBlock Text="{Binding DowntimeHours, StringFormat={}{0:0.#} ч}" FontSize="22" FontWeight="SemiBold" Foreground="{StaticResource WarningBrush}" Margin="0,5,0,0" /></StackPanel></Border>
+            <Border Style="{StaticResource SummaryCardStyle}"><StackPanel><TextBlock Text="Среднее выполнение" Style="{StaticResource MutedTextStyle}" /><TextBlock Text="{Binding AverageExecution, StringFormat={}{0:0.#} ч}" FontSize="22" FontWeight="SemiBold" Margin="0,5,0,0" /></StackPanel></Border>
+        </UniformGrid>
+        <Grid Grid.Row="3">
+            <Grid.ColumnDefinitions><ColumnDefinition Width="1.3*" /><ColumnDefinition Width="1.7*" /></Grid.ColumnDefinitions>
+            <Border Style="{StaticResource PanelStyle}" Padding="18" Margin="0,0,14,0">
+                <StackPanel>
+                    <Grid Margin="0,0,0,14"><TextBlock Text="Распределение заявок" Style="{StaticResource SectionTitleStyle}" /><Button Content="Экспорт PDF" Command="{Binding ExportPdfCommand}" Style="{StaticResource SecondaryButtonStyle}" HorizontalAlignment="Right" Padding="10,5" /></Grid>
+                    <StackPanel Orientation="Horizontal" Margin="0,7"><TextBlock Text="Выполнены" Width="110" /><ProgressBar Value="{Binding Completed, Mode=OneWay}" Maximum="100" Height="12" Width="190" Foreground="{StaticResource SuccessBrush}" /><TextBlock Text="{Binding Completed}" Margin="8,0,0,0" /></StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,7"><TextBlock Text="В работе" Width="110" /><ProgressBar Value="{Binding InProgress, Mode=OneWay}" Maximum="100" Height="12" Width="190" Foreground="{StaticResource AccentBrush}" /><TextBlock Text="{Binding InProgress}" Margin="8,0,0,0" /></StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,7"><TextBlock Text="Просрочены" Width="110" /><ProgressBar Value="{Binding Overdue, Mode=OneWay}" Maximum="100" Height="12" Width="190" Foreground="{StaticResource DangerBrush}" /><TextBlock Text="{Binding Overdue}" Margin="8,0,0,0" /></StackPanel>
+                    <TextBlock Text="Показатели рассчитаны по данным базы данных." Style="{StaticResource MutedTextStyle}" TextWrapping="Wrap" Margin="0,18,0,0" />
+                </StackPanel>
+            </Border>
+            <Border Grid.Column="1" Style="{StaticResource PanelStyle}" Padding="0" Margin="0">
+                <DockPanel><TextBlock DockPanel.Dock="Top" Text="Сводные данные" Style="{StaticResource SectionTitleStyle}" Margin="18,16,18,10" />
+                    <DataGrid ItemsSource="{Binding Items}"><DataGrid.Columns>
+                        <DataGridTextColumn Header="Показатель" Binding="{Binding Metric}" Width="2*" />
+                        <DataGridTextColumn Header="Значение" Binding="{Binding Value}" Width="120" />
+                        <DataGridTextColumn Header="Изменение" Binding="{Binding Change}" Width="120" />
+                    </DataGrid.Columns></DataGrid>
+                </DockPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Page>

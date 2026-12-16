@@ -1,0 +1,12 @@
+<Window x:Class="Work.Views.Dialogs.MaterialWriteOffDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Списание материала" SizeToContent="WidthAndHeight" Width="500" WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <StackPanel Margin="24">
+        <TextBlock Text="Списание материала по заявке" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,18" />
+        <TextBlock Text="Материал" /><ComboBox Margin="0,5,0,12" />
+        <TextBlock Text="Количество" /><TextBox Margin="0,5,0,12" />
+        <TextBlock Text="Доступный остаток: —" Margin="0,0,0,18" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"><Button Content="Отмена" IsCancel="True" Padding="14,7" Margin="0,0,8,0" /><Button Content="Списать" IsDefault="True" Padding="14,7" /></StackPanel>
+    </StackPanel>
+</Window>

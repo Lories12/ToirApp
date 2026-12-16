@@ -1,0 +1,13 @@
+﻿<Window x:Class="Work.Views.Dialogs.MaterialOrderRequestDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Запрос материала" SizeToContent="WidthAndHeight" Width="500" WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <StackPanel Margin="24">
+        <TextBlock Text="Запрос на пополнение склада" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,18" />
+        <TextBlock Text="Материал" /><TextBox Text="{Binding MaterialName}" IsReadOnly="True" Margin="0,5,0,12" />
+        <TextBlock Text="Текущий остаток: —" Margin="0,0,0,12" />
+        <TextBlock Text="Запрашиваемое количество" /><TextBox Margin="0,5,0,12" />
+        <TextBlock Text="Комментарий" /><TextBox Height="70" TextWrapping="Wrap" AcceptsReturn="True" Margin="0,5,0,20" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"><Button Content="Отмена" IsCancel="True" Padding="14,7" Margin="0,0,8,0" /><Button Content="Отправить запрос" IsDefault="True" Padding="14,7" /></StackPanel>
+    </StackPanel>
+</Window>

@@ -1,0 +1,16 @@
+﻿<UserControl x:Class="Work.Views.Controls.NotificationsPopup"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Popup IsOpen="{Binding IsOpen}" Placement="Bottom" StaysOpen="False" AllowsTransparency="True">
+        <Border Background="White" BorderBrush="#FFD7DDE2" BorderThickness="1" CornerRadius="6" Padding="14" Width="360">
+            <StackPanel>
+                <TextBlock Text="Уведомления" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,10" />
+                <ItemsControl ItemsSource="{Binding Notifications}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate><Border BorderBrush="#FFE8EBEE" BorderThickness="0,0,0,1" Padding="8"><TextBlock Text="{Binding Message}" TextWrapping="Wrap" /></Border></DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+        </Border>
+    </Popup>
+</UserControl>

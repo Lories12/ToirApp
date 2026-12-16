@@ -1,0 +1,41 @@
+﻿using System;
+using System.IO;
+using System.IO.Compression;
+using System.Text;
+using Work.Services;
+
+internal static class Program
+{
+    [STAThread]
+    private static void Main()
+    {
+    var folder = Path.Combine(AppContext.BaseDirectory, "generated");
+    Directory.CreateDirectory(folder);
+    var rows = new[] { ("Заявки", "12", "0"), ("Выполнено", "7", "1") };
+    var excel = Path.Combine(folder, "check.xlsx");
+    var pdf = Path.Combine(folder, "check.pdf");
+    ReportExportService.ExportExcel(excel, rows);
+    ReportExportService.ExportPdf(pdf, "Проверка отчёта", rows);
+
+    using (var archive = ZipFile.OpenRead(excel))
+    {
+        if (archive.GetEntry("xl/worksheets/sheet1.xml") is null)
+            throw new InvalidDataException("XLSX worksheet missing");
+        using var reader = new StreamReader(archive.GetEntry("xl/worksheets/sheet1.xml")!.Open());
+        if (!reader.ReadToEnd().Contains("Заявки", StringComparison.Ordinal))
+            throw new InvalidDataException("XLSX data missing");
+    }
+
+    var pdfBytes = File.ReadAllBytes(pdf);
+    var pdfText = Encoding.Latin1.GetString(pdfBytes);
+    var pdfHeader = pdfText[..8];
+    var eofIndex = pdfText.LastIndexOf("%%EOF\n", StringComparison.Ordinal);
+    var startXrefIndex = pdfText.LastIndexOf("startxref\n", StringComparison.Ordinal);
+    if (pdfHeader != "%PDF-1.4" || eofIndex < 0 || startXrefIndex < 0)
+        throw new InvalidDataException("PDF structure missing");
+    var xrefOffset = int.Parse(pdfText[(startXrefIndex + 10)..].Split('\n')[0]);
+    if (!pdfText.AsSpan(xrefOffset).StartsWith("xref\n", StringComparison.Ordinal))
+        throw new InvalidDataException("PDF cross-reference offset is invalid");
+    Console.WriteLine($"XLSX ZIP/worksheet valid: {new FileInfo(excel).Length} bytes; PDF header, EOF and xref valid: {new FileInfo(pdf).Length} bytes");
+    }
+}

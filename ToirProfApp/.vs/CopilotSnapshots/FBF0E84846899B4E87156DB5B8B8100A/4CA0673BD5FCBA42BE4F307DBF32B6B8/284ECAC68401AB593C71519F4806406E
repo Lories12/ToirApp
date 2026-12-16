@@ -1,0 +1,6 @@
+﻿namespace Work.ViewModels;
+
+public sealed class LoginWindowViewModel
+{
+    public string Email { get; set; } = string.Empty;
+}

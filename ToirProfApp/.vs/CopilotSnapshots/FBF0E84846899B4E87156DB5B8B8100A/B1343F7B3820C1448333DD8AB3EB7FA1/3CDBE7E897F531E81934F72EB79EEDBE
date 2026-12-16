@@ -1,0 +1,13 @@
+﻿namespace Work.Services;
+
+public interface IApiClient { }
+
+public interface IAuthService { }
+
+public interface INavigationService { }
+
+public interface IDialogService { }
+
+public interface ICacheService { }
+
+public interface INotificationService { }

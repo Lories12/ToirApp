@@ -1,0 +1,163 @@
+﻿using System.Collections.ObjectModel;
+using Work.Infrastructure;
+using Work.Models;
+using Work.Services;
+
+namespace Work.ViewModels;
+
+public sealed class DashboardPageViewModel : ObservableObject
+{
+    private readonly INavigationService _navigation;
+    private readonly IDialogService _dialogs;
+
+    public DashboardPageViewModel(INavigationService navigation, IDialogService dialogs)
+    {
+        _navigation = navigation;
+        _dialogs = dialogs;
+        OpenEquipmentCommand = new RelayCommand(() => navigation.Navigate<Work.Views.Pages.EquipmentListPage>());
+        OpenWorkOrdersCommand = new RelayCommand(() => navigation.Navigate<Work.Views.Pages.WorkOrdersPage>());
+        OpenScheduleCommand = new RelayCommand(() => navigation.Navigate<Work.Views.Pages.SchedulePage>());
+        OpenMaterialsCommand = new RelayCommand(() => navigation.Navigate<Work.Views.Pages.MaterialsPage>());
+    }
+
+    public RelayCommand OpenEquipmentCommand { get; }
+    public RelayCommand OpenWorkOrdersCommand { get; }
+    public RelayCommand OpenScheduleCommand { get; }
+    public RelayCommand OpenMaterialsCommand { get; }
+}
+
+public sealed class EquipmentListPageViewModel : ObservableObject
+{
+    private readonly IDialogService _dialogs;
+    private string _searchText = "";
+
+    public EquipmentListPageViewModel(IDialogService dialogs)
+    {
+        _dialogs = dialogs;
+        Items = new ObservableCollection<EquipmentDto>
+        {
+            new() { InventoryNumber="EQ-001", Name="Токарно-винторезный станок", Model="16К20", Location="Участок МТО", CommissionedAt=new DateTime(2018,3,15), Status="В работе", LastMaintenanceAt=new DateTime(2027,1,20) },
+            new() { InventoryNumber="EQ-002", Name="Вертикально-фрезерный станок", Model="6Р13Ф3", Location="Участок МТО", CommissionedAt=new DateTime(2019,7,20), Status="В работе", LastMaintenanceAt=new DateTime(2027,1,25) },
+            new() { InventoryNumber="EQ-005", Name="Координатно-расточной станок", Model="2Е450", Location="Участок ТО", CommissionedAt=new DateTime(2016,9,12), Status="В ремонте", LastMaintenanceAt=new DateTime(2027,1,18) }
+        };
+        AddCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.EquipmentEditDialog)));
+        OpenCommand = new RelayCommand(() => _dialogs.ShowWindow(typeof(Work.Views.Windows.EquipmentCardWindow)));
+        ResetCommand = new RelayCommand(() => SearchText = "");
+    }
+
+    public ObservableCollection<EquipmentDto> Items { get; }
+    public string SearchText
+    {
+        get => _searchText;
+        set => SetProperty(ref _searchText, value);
+    }
+    public RelayCommand AddCommand { get; }
+    public RelayCommand OpenCommand { get; }
+    public RelayCommand ResetCommand { get; }
+}
+
+public sealed class WorkOrdersPageViewModel : ObservableObject
+{
+    private readonly IDialogService _dialogs;
+
+    public WorkOrdersPageViewModel(IDialogService dialogs)
+    {
+        _dialogs = dialogs;
+        Items = new ObservableCollection<WorkOrderDto>
+        {
+            new() { Number="Z-2027-0011", EquipmentName="16К20 (EQ-001)", MaintenanceType="TP", Priority="Высокий", Status="В работе", TeamName="Бригада №1", CreatedAt=new DateTime(2027,1,18), PlannedEndAt=new DateTime(2027,1,20) },
+            new() { Number="Z-2027-0012", EquipmentName="2Е450 (EQ-005)", MaintenanceType="TO-2", Priority="Средний", Status="Ожидает материалов", TeamName="Бригада №1", CreatedAt=new DateTime(2027,1,19), PlannedEndAt=new DateTime(2027,1,22) },
+            new() { Number="Z-2027-0013", EquipmentName="6Р13Ф3 (EQ-002)", MaintenanceType="TO-1", Priority="Низкий", Status="Создана", TeamName="Не назначена", CreatedAt=new DateTime(2027,1,20), PlannedEndAt=new DateTime(2027,1,25) }
+        };
+        CreateCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.WorkOrderCreateDialog)));
+        OpenCommand = new RelayCommand(() => _dialogs.ShowWindow(typeof(Work.Views.Windows.WorkOrderCardWindow)));
+    }
+
+    public ObservableCollection<WorkOrderDto> Items { get; }
+    public RelayCommand CreateCommand { get; }
+    public RelayCommand OpenCommand { get; }
+}
+
+public sealed class SchedulePageViewModel : ObservableObject
+{
+    private readonly IDialogService _dialogs;
+
+    public SchedulePageViewModel(IDialogService dialogs)
+    {
+        _dialogs = dialogs;
+        Items = new ObservableCollection<ScheduleDto>
+        {
+            new() { PlannedDate=new DateTime(2027,1,20), EquipmentName="16К20 (EQ-001)", MaintenanceType="TO-2", TeamName="Бригада №1", Status="Запланировано" },
+            new() { PlannedDate=new DateTime(2027,1,25), EquipmentName="6Р13Ф3 (EQ-002)", MaintenanceType="TO-1", TeamName="Бригада №1", Status="Запланировано" },
+            new() { PlannedDate=new DateTime(2027,3,10), EquipmentName="16К20 (EQ-001)", MaintenanceType="TO-1", TeamName="Бригада №1", Status="Запланировано" }
+        };
+        AddCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.ScheduleEntryDialog)));
+        CreateWorkOrderCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.WorkOrderCreateDialog)));
+    }
+
+    public ObservableCollection<ScheduleDto> Items { get; }
+    public RelayCommand AddCommand { get; }
+    public RelayCommand CreateWorkOrderCommand { get; }
+}
+
+public sealed class TeamsPageViewModel : ObservableObject
+{
+    public TeamsPageViewModel(IDialogService dialogs)
+    {
+        Items = new ObservableCollection<TeamDto>
+        {
+            new() { Name="Бригада №1", Specialization="Механики-ремонтники", MemberCount=4, ActiveWorkOrders=2, LoadPercent=68 },
+            new() { Name="Бригада №2", Specialization="Электрики-сварщики", MemberCount=5, ActiveWorkOrders=3, LoadPercent=82 },
+            new() { Name="Бригада №3", Specialization="Электромонтёры-схемщики", MemberCount=4, ActiveWorkOrders=1, LoadPercent=42 }
+        };
+        OpenAssignmentCommand = new RelayCommand(() => dialogs.ShowDialog(typeof(Work.Views.Dialogs.AssignTeamDialog)));
+    }
+
+    public ObservableCollection<TeamDto> Items { get; }
+    public RelayCommand OpenAssignmentCommand { get; }
+}
+
+public sealed class MaterialsPageViewModel : ObservableObject
+{
+    private readonly IDialogService _dialogs;
+
+    public MaterialsPageViewModel(IDialogService dialogs)
+    {
+        _dialogs = dialogs;
+        Items = new ObservableCollection<MaterialDto>
+        {
+            new() { Code="М-001", Name="Масло индустриальное И-20", Unit="л", StockBalance=200, MinimumBalance=50, WarehouseName="Склад №3", StockStatus="Достаточно" },
+            new() { Code="М-003", Name="Фильтр масляный (16К20)", Unit="шт", StockBalance=15, MinimumBalance=5, WarehouseName="Склад №1", StockStatus="Достаточно" },
+            new() { Code="М-004", Name="Ремень приводной (6Р13Ф3)", Unit="шт", StockBalance=2, MinimumBalance=3, WarehouseName="Склад №1", StockStatus="Ниже минимума" }
+        };
+        OpenCardCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.MaterialCardDialog)));
+        RequestCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.MaterialOrderRequestDialog)));
+    }
+
+    public ObservableCollection<MaterialDto> Items { get; }
+    public RelayCommand OpenCardCommand { get; }
+    public RelayCommand RequestCommand { get; }
+}
+
+public sealed class ReportsPageViewModel : ObservableObject
+{
+    private readonly IDialogService _dialogs;
+
+    public ReportsPageViewModel(IDialogService dialogs)
+    {
+        _dialogs = dialogs;
+        Items = new ObservableCollection<ReportMetricDto>
+        {
+            new() { Metric="Общее число оборудования", Value="15", Change="0" },
+            new() { Metric="Выполненные заявки", Value="12", Change="+3" },
+            new() { Metric="Время простоев", Value="38 ч", Change="-6 ч" },
+            new() { Metric="Среднее время выполнения", Value="5.4 ч", Change="-0.8 ч" }
+        };
+        GenerateCommand = new RelayCommand(() => _dialogs.ShowWindow(typeof(Work.Views.Windows.ReportPreviewWindow)));
+        ExportPdfCommand = new RelayCommand(() => _dialogs.ShowError("Экспорт в PDF выполнен в демонстрационном режиме.", "MOCK_EXPORT"));
+    }
+
+    public ObservableCollection<ReportMetricDto> Items { get; }
+    public RelayCommand GenerateCommand { get; }
+    public RelayCommand ExportPdfCommand { get; }
+}

@@ -1,0 +1,16 @@
+﻿<Page x:Class="Work.Views.Pages.SchedulePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="График ТО">
+    <DockPanel Margin="24">
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,16">
+            <TextBlock Text="График технического обслуживания" FontSize="24" FontWeight="SemiBold" VerticalAlignment="Center" />
+            <Button Content="Добавить запись" Margin="20,0,0,0" Padding="14,7" />
+            <Button Content="Создать заявку" Margin="8,0,0,0" Padding="14,7" />
+        </StackPanel>
+        <TabControl>
+            <TabItem Header="Календарь"><Calendar /></TabItem>
+            <TabItem Header="Список"><DataGrid IsReadOnly="True" AutoGenerateColumns="True" /></TabItem>
+        </TabControl>
+    </DockPanel>
+</Page>

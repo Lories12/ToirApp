@@ -1,0 +1,13 @@
+﻿using System.Windows;
+using Work.ViewModels;
+
+namespace Work.Views.Dialogs;
+
+public partial class ChangePasswordDialog : Window
+{
+    public ChangePasswordDialog(ChangePasswordDialogViewModel viewModel)
+    {
+        InitializeComponent();
+        DataContext = viewModel;
+    }
+}

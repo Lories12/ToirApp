@@ -1,0 +1,409 @@
+﻿using System.Collections.ObjectModel;
+using Work.Infrastructure;
+using Work.Models;
+using Work.Services;
+
+namespace Work.ViewModels;
+
+public sealed class DashboardPageViewModel : ObservableObject
+{
+    private readonly IDatabaseService _database;
+    private readonly IDialogService _dialogs;
+    private int _openWorkOrders;
+    private int _equipmentInWork;
+    private int _lowStock;
+    private int _upcomingMaintenance;
+    private int _equipmentInRepair;
+    private int _equipmentIdle;
+
+    public DashboardPageViewModel(INavigationService navigation, IDialogService dialogs, IDatabaseService database)
+    {
+        _database = database;
+        _dialogs = dialogs;
+        WorkOrders = new ObservableCollection<WorkOrderDto>();
+        Schedule = new ObservableCollection<ScheduleDto>();
+        OpenEquipmentCommand = new RelayCommand(() => navigation.Navigate<Work.Views.Pages.EquipmentListPage>());
+        OpenWorkOrdersCommand = new RelayCommand(() => navigation.Navigate<Work.Views.Pages.WorkOrdersPage>());
+        OpenScheduleCommand = new RelayCommand(() => navigation.Navigate<Work.Views.Pages.SchedulePage>());
+        OpenMaterialsCommand = new RelayCommand(() => navigation.Navigate<Work.Views.Pages.MaterialsPage>());
+        _ = LoadAsync();
+    }
+
+    public ObservableCollection<WorkOrderDto> WorkOrders { get; }
+    public ObservableCollection<ScheduleDto> Schedule { get; }
+    public int OpenWorkOrders { get => _openWorkOrders; private set => SetProperty(ref _openWorkOrders, value); }
+    public int EquipmentInWork { get => _equipmentInWork; private set => SetProperty(ref _equipmentInWork, value); }
+    public int LowStock { get => _lowStock; private set => SetProperty(ref _lowStock, value); }
+    public int UpcomingMaintenance { get => _upcomingMaintenance; private set => SetProperty(ref _upcomingMaintenance, value); }
+    public int EquipmentInRepair { get => _equipmentInRepair; private set => SetProperty(ref _equipmentInRepair, value); }
+    public int EquipmentIdle { get => _equipmentIdle; private set => SetProperty(ref _equipmentIdle, value); }
+    public RelayCommand OpenEquipmentCommand { get; }
+    public RelayCommand OpenWorkOrdersCommand { get; }
+    public RelayCommand OpenScheduleCommand { get; }
+    public RelayCommand OpenMaterialsCommand { get; }
+
+    private async Task LoadAsync()
+    {
+        try
+        {
+            var equipment = await _database.LoadEquipmentAsync();
+            var workOrders = await _database.LoadWorkOrdersAsync();
+            var schedules = await _database.LoadSchedulesAsync();
+            var materials = await _database.LoadMaterialsAsync();
+
+            OpenWorkOrders = workOrders.Count(x => x.Status.Code is not ("closed" or "cancelled" or "закрыта" or "отменена"));
+            EquipmentInWork = equipment.Count(x => x.Status.Name.Contains("работ", StringComparison.OrdinalIgnoreIgnoreCase));
+            EquipmentInRepair = equipment.Count(x => x.Status.Name.Contains("ремонт", StringComparison.OrdinalIgnoreIgnoreCase));
+            EquipmentIdle = equipment.Count(x => x.Status.Name.Contains("просто", StringComparison.OrdinalIgnoreIgnoreCase));
+            LowStock = materials.Count(x => x.StockQty < x.MinStockQty);
+            UpcomingMaintenance = schedules.Count(x => x.Status != "cancelled" && x.PlannedDate >= DateOnly.FromDateTime(DateTime.Today) && x.PlannedDate <= DateOnly.FromDateTime(DateTime.Today.AddDays(30)));
+
+            WorkOrders.Clear();
+            foreach (var order in workOrders.Where(x => x.Status.Code is not ("closed" or "cancelled" or "закрыта" or "отменена")).Take(10))
+            {
+                WorkOrders.Add(new WorkOrderDto
+                {
+                    Number = order.Number,
+                    EquipmentName = order.Equipment.Name,
+                    MaintenanceType = order.MaintenanceType?.Code ?? order.Type,
+                    Priority = order.Priority,
+                    Status = order.Status.Name,
+                    TeamName = order.WorkOrderAssignment?.Team?.Name ?? "Не назначена",
+                    CreatedAt = order.CreatedAt,
+                    PlannedEndAt = order.PlannedEnd?.ToUniversalTime()
+                });
+            }
+
+            Schedule.Clear();
+            foreach (var item in schedules.Where(x => x.PlannedDate >= DateOnly.FromDateTime(DateTime.Today)).Take(10))
+            {
+                Schedule.Add(new ScheduleDto
+                {
+                    PlannedDate = item.PlannedDate.ToDateTime(TimeOnly.MinValue),
+                    EquipmentName = item.Equipment.Name,
+                    MaintenanceType = item.MaintenanceType.Code,
+                    TeamName = item.Team?.Name ?? "Не назначена",
+                    Status = item.Status
+                });
+            }
+        }
+        catch (Exception exception)
+        {
+            _dialogs.ShowError($"Не удалось загрузить данные обзора: {exception.Message}", "DB_DASHBOARD");
+        }
+    }
+}
+
+public sealed class EquipmentListPageViewModel : ObservableObject
+{
+    private readonly IDatabaseService _database;
+    private readonly IDialogService _dialogs;
+    private readonly List<EquipmentDto> _allItems = new();
+    private string _searchText = "";
+    private string? _selectedStatus;
+    private Workshop? _selectedWorkshop;
+    private int _totalEquipment;
+    private int _equipmentInWork;
+    private int _equipmentInRepair;
+    private int _equipmentIdle;
+
+    public EquipmentListPageViewModel(IDatabaseService database, IDialogService dialogs)
+    {
+        _database = database;
+        _dialogs = dialogs;
+        Items = new ObservableCollection<EquipmentDto>();
+        Statuses = new ObservableCollection<string>();
+        Workshops = new ObservableCollection<Workshop>();
+        AddCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.EquipmentEditDialog)));
+        OpenCommand = new RelayCommand(() => _dialogs.ShowWindow(typeof(Work.Views.Windows.EquipmentCardWindow)));
+        ResetCommand = new RelayCommand(ResetFilters);
+        _ = LoadAsync();
+    }
+
+    public ObservableCollection<EquipmentDto> Items { get; }
+    public ObservableCollection<string> Statuses { get; }
+    public ObservableCollection<Workshop> Workshops { get; }
+    public int TotalEquipment { get => _totalEquipment; private set => SetProperty(ref _totalEquipment, value); }
+    public int EquipmentInWork { get => _equipmentInWork; private set => SetProperty(ref _equipmentInWork, value); }
+    public int EquipmentInRepair { get => _equipmentInRepair; private set => SetProperty(ref _equipmentInRepair, value); }
+    public int EquipmentIdle { get => _equipmentIdle; private set => SetProperty(ref _equipmentIdle, value); }
+    public string SearchText { get => _searchText; set { if (SetPropertyWithChanged(ref _searchText, value)) ApplyFilters(); } }
+    public string? SelectedStatus { get => _selectedStatus; set { if (SetPropertyWithChanged(ref _selectedStatus, value)) ApplyFilters(); } }
+    public Workshop? SelectedWorkshop { get => _selectedWorkshop; set { if (SetPropertyWithChanged(ref _selectedWorkshop, value)) ApplyFilters(); } }
+    public RelayCommand AddCommand { get; }
+    public RelayCommand OpenCommand { get; }
+    public RelayCommand ResetCommand { get; }
+
+    private async Task LoadAsync()
+    {
+        try
+        {
+            var equipment = await _database.LoadEquipmentAsync();
+            var statuses = await _database.LoadEquipmentStatusesAsync();
+            var workshops = await _database.LoadWorkshopsAsync();
+
+            foreach (var status in statuses) Statuses.Add(status.Name);
+            foreach (var workshop in workshops) Workshops.Add(workshop);
+
+            _allItems.Clear();
+            foreach (var item in equipment)
+            {
+                _allItems.Add(new EquipmentDto
+                {
+                    InventoryNumber = item.InventoryNumber,
+                    Name = item.Name,
+                    Model = item.Model.Name,
+                    Location = item.Workshop.Name,
+                    CommissionedAt = item.CommissionedDate.ToDateTime(TimeOnly.MinValue),
+                    Status = item.Status.Name,
+                    LastMaintenanceAt = null
+                });
+            }
+
+            TotalEquipment = equipment.Count;
+            EquipmentInWork = equipment.Count(x => x.Status.Name.Contains("работ", StringComparison.OrdinalIgnoreIgnoreCase));
+            EquipmentInRepair = equipment.Count(x => x.Status.Name.Contains("ремонт", StringComparison.OrdinalIgnoreIgnoreCase));
+            EquipmentIdle = equipment.Count(x => x.Status.Name.Contains("просто", StringComparison.OrdinalIgnoreIgnoreCase));
+            ApplyFilters();
+        }
+        catch (Exception exception)
+        {
+            _dialogs.ShowError($"Не удалось загрузить оборудование: {exception.Message}", "DB_EQUIPMENT");
+        }
+    }
+
+    private void ResetFilters()
+    {
+        SearchText = "";
+        SelectedStatus = null;
+        SelectedWorkshop = null;
+    }
+
+    private void ApplyFilters()
+    {
+        Items.Clear();
+        foreach (var item in _allItems.Where(x =>
+            (string.IsNullOrWhiteSpace(SearchText) || x.Name.Contains(SearchText, StringComparison.OrdinalIgnoreCase) || x.InventoryNumber.Contains(SearchText, StringComparison.OrdinalIgnoreCase) || x.Model.Contains(SearchText, StringComparison.OrdinalIgnoreCase))
+            && (SelectedStatus is null || x.Status == SelectedStatus)
+            && (SelectedWorkshop is null || x.Location == SelectedWorkshop.Name)))
+            Items.Add(item);
+    }
+}
+
+public sealed class WorkOrdersPageViewModel : ObservableObject
+{
+    private readonly IDatabaseService _database;
+    private readonly IDialogService _dialogs;
+
+    public WorkOrdersPageViewModel(IDatabaseService database, IDialogService dialogs)
+    {
+        _database = database;
+        _dialogs = dialogs;
+        Items = new ObservableCollection<WorkOrderDto>();
+        CreateCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.WorkOrderCreateDialog)));
+        OpenCommand = new RelayCommand(() => _dialogs.ShowWindow(typeof(Work.Views.Windows.WorkOrderCardWindow)));
+        _ = LoadAsync();
+    }
+
+    public ObservableCollection<WorkOrderDto> Items { get; }
+    public RelayCommand CreateCommand { get; }
+    public RelayCommand OpenCommand { get; }
+
+    private async Task LoadAsync()
+    {
+        try
+        {
+            foreach (var order in await _database.LoadWorkOrdersAsync())
+            {
+                Items.Add(new WorkOrderDto
+                {
+                    Number = order.Number,
+                    EquipmentName = order.Equipment.Name,
+                    MaintenanceType = order.MaintenanceType?.Code ?? order.Type,
+                    Priority = order.Priority,
+                    Status = order.Status.Name,
+                    TeamName = order.WorkOrderAssignment?.Team?.Name ?? "Не назначена",
+                    CreatedAt = order.CreatedAt,
+                    PlannedEndAt = order.PlannedEnd
+                });
+            }
+        }
+        catch (Exception exception)
+        {
+            _dialogs.ShowError($"Не удалось загрузить заявки: {exception.Message}", "DB_WORKORDERS");
+        }
+    }
+}
+
+public sealed class SchedulePageViewModel : ObservableObject
+{
+    private readonly IDatabaseService _database;
+    private readonly IDialogService _dialogs;
+
+    public SchedulePageViewModel(IDatabaseService database, IDialogService dialogs)
+    {
+        _database = database;
+        _dialogs = dialogs;
+        Items = new ObservableCollection<ScheduleDto>();
+        AddCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.ScheduleEntryDialog)));
+        CreateWorkOrderCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.WorkOrderCreateDialog)));
+        _ = LoadAsync();
+    }
+
+    public ObservableCollection<ScheduleDto> Items { get; }
+    public RelayCommand AddCommand { get; }
+    public RelayCommand CreateWorkOrderCommand { get; }
+
+    private async Task LoadAsync()
+    {
+        try
+        {
+            foreach (var item in await _database.LoadSchedulesAsync())
+            {
+                Items.Add(new ScheduleDto
+                {
+                    PlannedDate = item.PlannedDate.ToDateTime(TimeOnly.MinValue),
+                    EquipmentName = item.Equipment.Name,
+                    MaintenanceType = item.MaintenanceType.Code,
+                    TeamName = item.Team?.Name ?? "Не назначена",
+                    Status = item.Status
+                });
+            }
+        }
+        catch (Exception exception)
+        {
+            _dialogs.ShowError($"Не удалось загрузить график ТО: {exception.Message}", "DB_SCHEDULE");
+        }
+    }
+}
+
+public sealed class TeamsPageViewModel : ObservableObject
+{
+    private readonly IDatabaseService _database;
+    private readonly IDialogService _dialogs;
+
+    public TeamsPageViewModel(IDatabaseService database, IDialogService dialogs)
+    {
+        _database = database;
+        _dialogs = dialogs;
+        Items = new ObservableCollection<TeamDto>();
+        Specializations = new ObservableCollection<string>();
+        OpenAssignmentCommand = new RelayCommand(() => dialogs.ShowDialog(typeof(Work.Views.Dialogs.AssignTeamDialog)));
+        _ = LoadAsync();
+    }
+
+    public ObservableCollection<TeamDto> Items { get; }
+    public ObservableCollection<string> Specializations { get; }
+    public RelayCommand OpenAssignmentCommand { get; }
+
+    private async Task LoadAsync()
+    {
+        try
+        {
+            var teams = await _database.LoadTeamsAsync();
+            var specializations = await _database.LoadTeamSpecializationsAsync();
+            foreach (var specialization in specializations) Specializations.Add(specialization.Name);
+            foreach (var team in teams)
+            {
+                Items.Add(new TeamDto
+                {
+                    Name = team.Name,
+                    Specialization = team.Specialization.Name,
+                    MemberCount = team.Users.Count,
+                    ActiveWorkOrders = team.WorkOrderAssignments.Count,
+                    LoadPercent = Math.Min(100, team.WorkOrderAssignments.Count * 25)
+                });
+            }
+        }
+        catch (Exception exception)
+        {
+            _dialogs.ShowError($"Не удалось загрузить бригады: {exception.Message}", "DB_TEAMS");
+        }
+    }
+}
+
+public sealed class MaterialsPageViewModel : ObservableObject
+{
+    private readonly IDatabaseService _database;
+    private readonly IDialogService _dialogs;
+
+    public MaterialsPageViewModel(IDatabaseService database, IDialogService dialogs)
+    {
+        _database = database;
+        _dialogs = dialogs;
+        Items = new ObservableCollection<MaterialDto>();
+        Warehouses = new ObservableCollection<string>();
+        OpenCardCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.MaterialCardDialog)));
+        RequestCommand = new RelayCommand(() => _dialogs.ShowDialog(typeof(Work.Views.Dialogs.MaterialOrderRequestDialog)));
+        _ = LoadAsync();
+    }
+
+    public ObservableCollection<MaterialDto> Items { get; }
+    public ObservableCollection<string> Warehouses { get; }
+    public RelayCommand OpenCardCommand { get; }
+    public RelayCommand RequestCommand { get; }
+
+    private async Task LoadAsync()
+    {
+        try
+        {
+            var materials = await _database.LoadMaterialsAsync();
+            var warehouses = await _database.LoadWarehousesAsync();
+            foreach (var warehouse in warehouses) Warehouses.Add(warehouse.Name);
+            foreach (var material in materials)
+            {
+                Items.Add(new MaterialDto
+                {
+                    Code = material.Code,
+                    Name = material.Name,
+                    Unit = material.Unit.ShortName,
+                    StockBalance = material.StockQty,
+                    MinimumBalance = material.MinStockQty,
+                    WarehouseName = material.Warehouse.Name,
+                    StockStatus = material.StockQty < material.MinStockQty ? "Ниже минимума" : "Достаточно"
+                });
+            }
+        }
+        catch (Exception exception)
+        {
+            _dialogs.ShowError($"Не удалось загрузить материалы: {exception.Message}", "DB_MATERIALS");
+        }
+    }
+}
+
+public sealed class ReportsPageViewModel : ObservableObject
+{
+    private readonly IDatabaseService _database;
+    private readonly IDialogService _dialogs;
+
+    public ReportsPageViewModel(IDatabaseService database, IDialogService dialogs)
+    {
+        _database = database;
+        _dialogs = dialogs;
+        Items = new ObservableCollection<ReportMetricDto>();
+        GenerateCommand = new RelayCommand(() => _dialogs.ShowWindow(typeof(Work.Views.Windows.ReportPreviewWindow)));
+        ExportPdfCommand = new RelayCommand(() => _dialogs.ShowError("Экспорт в PDF доступен после генерации отчёта.", "EXPORT_NOT_READY"));
+        _ = LoadAsync();
+    }
+
+    public ObservableCollection<ReportMetricDto> Items { get; }
+    public RelayCommand GenerateCommand { get; }
+    public RelayCommand ExportPdfCommand { get; }
+
+    private async Task LoadAsync()
+    {
+        try
+        {
+            var equipment = await _database.LoadEquipmentAsync();
+            var workOrders = await _database.LoadWorkOrdersAsync();
+            Items.Add(new ReportMetricDto { Metric="Общее число оборудования", Value=equipment.Count.ToString(), Change="0" });
+            Items.Add(new ReportMetricDto { Metric="Выполненные заявки", Value=workOrders.Count(x => x.Status.Name.Contains("выполн", StringComparison.OrdinalIgnoreCase) || x.Status.Name.Contains("закры", StringComparison.OrdinalIgnoreCase)).ToString(), Change="0" });
+            Items.Add(new ReportMetricDto { Metric="Активные заявки", Value=workOrders.Count(x => x.Status.Name is not ("Закрыта" or "Отменена")).ToString(), Change="0" });
+            Items.Add(new ReportMetricDto { Metric="Просроченные заявки", Value=workOrders.Count(x => x.PlannedEnd < DateTime.Now && x.Status.Name is not ("Закрыта" or "Отменена")).ToString(), Change="0" });
+        }
+        catch (Exception exception)
+        {
+            _dialogs.ShowError($"Не удалось загрузить данные отчёта: {exception.Message}", "DB_REPORTS");
+        }
+    }
+}

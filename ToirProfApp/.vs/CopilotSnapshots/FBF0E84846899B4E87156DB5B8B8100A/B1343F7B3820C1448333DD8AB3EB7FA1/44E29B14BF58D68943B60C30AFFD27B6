@@ -1,0 +1,13 @@
+﻿using System.Windows;
+using Work.ViewModels;
+
+namespace Work.Views.Windows;
+
+public partial class MainWindow : Window
+{
+    public MainWindow(MainWindowViewModel viewModel)
+    {
+        InitializeComponent();
+        DataContext = viewModel;
+    }
+}

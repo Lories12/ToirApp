@@ -1,0 +1,12 @@
+﻿<Page x:Class="Work.Views.Pages.TeamsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Бригады">
+    <DockPanel Margin="24">
+        <StackPanel DockPanel.Dock="Top" Margin="0,0,0,16">
+            <TextBlock Text="Бригады и загрузка" FontSize="26" FontWeight="SemiBold" Margin="0,0,0,14" />
+            <WrapPanel><DatePicker /><ComboBox Width="180" Height="30" Margin="8,0" ToolTip="Специализация" /></WrapPanel>
+        </StackPanel>
+        <DataGrid IsReadOnly="True" AutoGenerateColumns="True" />
+    </DockPanel>
+</Page>
