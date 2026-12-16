@@ -1638,11 +1638,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Lorie\\OneDrive\\Desktop\\Отбор\\Work\\Work\\Work.csproj",
+      "projectUniqueName": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Work.csproj",
       "projectName": "Work",
-      "projectPath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\Отбор\\Work\\Work\\Work.csproj",
+      "projectPath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Work.csproj",
       "packagesPath": "C:\\Users\\Lorie\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\Отбор\\Work\\Work\\obj\\",
+      "outputPath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Lorie\\AppData\\Roaming\\NuGet\\NuGet.Config",

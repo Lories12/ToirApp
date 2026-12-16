@@ -52,7 +52,7 @@ namespace Work.Views.Dialogs {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Work;V1.0.0.0;component/views/dialogs/assignteamdialog.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Work;component/views/dialogs/assignteamdialog.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Views\Dialogs\AssignTeamDialog.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

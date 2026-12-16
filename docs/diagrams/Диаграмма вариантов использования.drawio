@@ -1,0 +1,177 @@
+<mxfile host="app.diagrams.net" modified="2026-12-16T15:00:00.000Z" agent="Gemini" version="24.7.17">
+  <diagram id="toir-prof-usecase" name="Use Case Diagram - ТОиР-Проф">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Title -->
+        <mxCell id="title" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;ДИАГРАММА ВАРИАНТОВ ИСПОЛЬЗОВАНИЯ (USE CASE DIAGRAM)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Система управления ТОиР «ТОиР-Проф» (АО «ПМЗ»)&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="760" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- System Boundary -->
+        <mxCell id="sys_boundary" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Информационная система «ТОиР-Проф»&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#F8FAFC;strokeColor=#475569;strokeWidth=2;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="260" y="85" width="1100" height="860" as="geometry" />
+        </mxCell>
+
+        <!-- Package 1: Учётно-справочный контур -->
+        <mxCell id="pkg_ref" value="&lt;b&gt;Учётно-справочный контур (Оборудование и Нормативы)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#E0F7FA;strokeColor=#00838F;strokeWidth=1.5;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="285" y="130" width="520" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_equip" value="Ведение реестра оборудования&lt;br&gt;и истории статусов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#4DB6AC;strokeColor=#00695C;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="175" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_torefs" value="Управление справочником&lt;br&gt;видов ТО и нормативов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#4DB6AC;strokeColor=#00695C;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="255" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_checknorms" value="Проверка нормативов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#4DB6AC;strokeColor=#00695C;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="585" y="255" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_materials" value="Ведение справочника&lt;br&gt;материалов и запчастей (склад)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#4DB6AC;strokeColor=#00695C;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="340" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_users" value="Управление пользователями,&lt;br&gt;ролями и бригадами" style="ellipse;whiteSpace=wrap;html=1;fillColor=#4DB6AC;strokeColor=#00695C;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="575" y="340" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Package 2: Операционный контур -->
+        <mxCell id="pkg_oper" value="&lt;b&gt;Операционный контур (Планирование и Заявки)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#E3F2FD;strokeColor=#1565C0;strokeWidth=1.5;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="285" y="460" width="520" height="465" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_sched" value="Формирование графика&lt;br&gt;планового ТО" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="500" width="220" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_calcnext" value="Расчёт следующей&lt;br&gt;плановой даты ТО" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="585" y="500" width="200" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_createwo" value="Создание и регистрация заявок&lt;br&gt;(плановых, аварийных, текущих)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="565" width="220" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_autowo" value="Автоматическое создание&lt;br&gt;из графика ТО" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="585" y="565" width="200" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_assign" value="Назначение ремонтной бригады&lt;br&gt;на заявку" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="630" width="220" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_exec" value="Фиксация выполнения работ&lt;br&gt;и фотофиксация дефектов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="695" width="220" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_writeoff" value="Списание материалов&lt;br&gt;и запчастей по заявке" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="760" width="220" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_checkstock" value="Проверка остатков&lt;br&gt;на складе" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="585" y="760" width="200" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_closewo" value="Проверка и закрытие /&lt;br&gt;подтверждение заявки" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="825" width="220" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_downtime" value="Смена статусов и учёт времени&lt;br&gt;простоя оборудования" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="875" width="220" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Package 3: Аналитический контур и Экспорт -->
+        <mxCell id="pkg_analyt" value="&lt;b&gt;Аналитический контур и Экспорт&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#EDE7F6;strokeColor=#4527A0;strokeWidth=1.5;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="830" y="130" width="505" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_dash" value="Просмотр стратегических&lt;br&gt;дашбордов и KPI" style="ellipse;whiteSpace=wrap;html=1;fillColor=#6366F1;strokeColor=#3730A3;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="855" y="180" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_analyt" value="Анализ простоев оборудования&lt;br&gt;и эффективности бригад" style="ellipse;whiteSpace=wrap;html=1;fillColor=#6366F1;strokeColor=#3730A3;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="855" y="260" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_rep" value="Формирование сводных отчётов&lt;br&gt;по цехам" style="ellipse;whiteSpace=wrap;html=1;fillColor=#6366F1;strokeColor=#3730A3;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="855" y="340" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_export" value="Экспорт отчётов и карточек&lt;br&gt;в PDF / Excel" style="ellipse;whiteSpace=wrap;html=1;fillColor=#6366F1;strokeColor=#3730A3;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="855" y="425" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_templinks" value="Генерация временных&lt;br&gt;ссылок (15 сек)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#6366F1;strokeColor=#3730A3;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="425" width="175" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Package 4: Системное администрирование -->
+        <mxCell id="pkg_admin" value="&lt;b&gt;Системное администрирование и Интеграция&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ECEFF1;strokeColor=#455A64;strokeWidth=1.5;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="830" y="545" width="505" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_rbac" value="Управление правами доступа&lt;br&gt;(RBAC)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#64748B;strokeColor=#334155;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="890" y="610" width="250" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_audit" value="Аудит и просмотр журнала&lt;br&gt;операций" style="ellipse;whiteSpace=wrap;html=1;fillColor=#64748B;strokeColor=#334155;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="890" y="705" width="250" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_sync1c" value="Синхронизация данных с 1С&lt;br&gt;(заглушка)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#64748B;strokeColor=#334155;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="890" y="805" width="250" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- Actors Left -->
+        <mxCell id="act_master" value="&lt;b&gt;Мастер цеха&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#E0F7FA;strokeColor=#00695C;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="95" y="240" width="45" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="act_worker" value="&lt;b&gt;Член ремонтной&lt;br&gt;бригады / Бригадир&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#E3F2FD;strokeColor=#1D4ED8;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="95" y="490" width="45" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="act_engineer" value="&lt;b&gt;Инженер по ТОиР&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#E0F7FA;strokeColor=#00695C;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="95" y="730" width="45" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- Actors Right -->
+        <mxCell id="act_manager" value="&lt;b&gt;Руководитель&lt;br&gt;ТОиР-службы /&lt;br&gt;Главный инженер&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#EDE7F6;strokeColor=#3730A3;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1465" y="260" width="45" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="act_admin" value="&lt;b&gt;Администратор&lt;br&gt;системы&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ECEFF1;strokeColor=#334155;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1465" y="610" width="45" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="act_erp" value="&amp;lt;&amp;lt;actor&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Внешняя система&lt;br&gt;(1С:УПП / ERP)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#455A64;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1415" y="805" width="150" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- Include & Extend Edges -->
+        <mxCell id="rel_inc1" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;" edge="1" parent="1" source="uc_torefs" target="uc_checknorms">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_inc2" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;" edge="1" parent="1" source="uc_sched" target="uc_calcnext">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_ext1" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;" edge="1" parent="1" source="uc_autowo" target="uc_createwo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_inc3" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;" edge="1" parent="1" source="uc_writeoff" target="uc_checkstock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_inc4" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;" edge="1" parent="1" source="uc_export" target="uc_templinks">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Actor Associations -->
+        <mxCell id="e_m1" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_master" target="uc_equip"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_m2" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_master" target="uc_materials"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_m3" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_master" target="uc_createwo"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_m4" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_master" target="uc_assign"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_m5" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_master" target="uc_writeoff"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_m6" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_master" target="uc_closewo"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_m7" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_master" target="uc_downtime"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="e_w1" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_worker" target="uc_exec"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_w2" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_worker" target="uc_writeoff"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="e_e1" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_engineer" target="uc_equip"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_e2" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_engineer" target="uc_torefs"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_e3" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_engineer" target="uc_sched"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_e4" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_engineer" target="uc_createwo"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="e_mg1" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_manager" target="uc_dash"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_mg2" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_manager" target="uc_analyt"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_mg3" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_manager" target="uc_rep"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_mg4" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_manager" target="uc_export"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="e_a1" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_admin" target="uc_users"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_a2" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_admin" target="uc_rbac"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_a3" style="endArrow=none;html=1;strokeColor=#334155;" edge="1" parent="1" source="act_admin" target="uc_audit"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="e_erp" style="endArrow=open;endSize=10;html=1;strokeColor=#334155;" edge="1" parent="1" source="uc_sync1c" target="act_erp"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,189 +1,183 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\",
+  "WorkspaceRootPath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\services\\mockservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\services\\mockservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\services\\mockservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\services\\idatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\services\\idatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\services\\idatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\infrastructure\\asyncloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\infrastructure\\asyncloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\infrastructure\\asyncloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\models\\dbloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\models\\dbloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\models\\dbloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\work.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\work.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\work.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\profiledialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\profiledialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\profiledialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\pageviewmodelsmock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\pageviewmodelsmock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\pageviewmodelsmock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\infrastructure\\mvvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\infrastructure\\mvvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\infrastructure\\mvvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\equipmenteditdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\equipmenteditdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\equipmenteditdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\dashboardpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\dashboardpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\dashboardpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\equipmentlistpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\equipmentlistpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\equipmentlistpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\workorderspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\workorderspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\workorderspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\schedulepageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\schedulepageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\schedulepageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\teamspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\teamspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\teamspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\materialspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\materialspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\materialspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\reportspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\reportspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\reportspageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\changepassworddialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\changepassworddialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\changepassworddialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\scheduleentrydialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\scheduleentrydialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\scheduleentrydialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\assignteamdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\assignteamdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\assignteamdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\workordercreatedialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\workordercreatedialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\workordercreatedialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\dialogs\\changepassworddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\dialogs\\changepassworddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\dialogs\\changepassworddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\materialorderrequestdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\materialorderrequestdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\materialorderrequestdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\viewmodels\\reportpreviewwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\viewmodels\\reportpreviewwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\viewmodels\\reportpreviewwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\pages\\reportspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\pages\\reportspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\pages\\reportspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\pages\\dashboardpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\pages\\dashboardpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\pages\\dashboardpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\pages\\schedulepage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\pages\\schedulepage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\pages\\schedulepage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\windows\\reportpreviewwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\windows\\reportpreviewwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\windows\\reportpreviewwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\services\\reportexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\services\\reportexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\services\\reportexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\dialogs\\errordialog.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\dialogs\\errordialog.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\dialogs\\errordialog.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\dbinspect.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:session-state\\dbinspect\\dbinspect.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\dbinspect.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:session-state\\dbinspect\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\dialogs\\workordercreatedialog.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\dialogs\\workordercreatedialog.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\dialogs\\workordercreatedialog.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\exporttest.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:session-state\\exporttest\\exporttest.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\exporttest.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:session-state\\exporttest\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\roleinspect.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:session-state\\roleinspect\\roleinspect.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\roleinspect.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:session-state\\roleinspect\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\models\\mockdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\models\\mockdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\models\\mockdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u043E\u0442\u0431\u043E\u0440\\work\\work\\views\\pages\\workorderspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|c:\\users\\lorie\\onedrive\\desktop\\toir-prof\\toirprofapp\\work\\views\\pages\\workorderspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7066A6D9-DC2F-B471-A340-440046F0ECF0}|Work\\Work.csproj|solutionrelative:work\\views\\pages\\workorderspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
@@ -200,9 +194,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Windows\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Windows\\MainWindow.xaml",
               "RelativeDocumentMoniker": "Work\\Views\\Windows\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Windows\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Windows\\MainWindow.xaml",
               "RelativeToolTip": "Work\\Views\\Windows\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-16T11:32:48.606Z",
@@ -213,28 +207,26 @@
               "$type": "Document",
               "DocumentIndex": 45,
               "Title": "WorkOrdersPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Pages\\WorkOrdersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Pages\\WorkOrdersPage.xaml",
               "RelativeDocumentMoniker": "Work\\Views\\Pages\\WorkOrdersPage.xaml",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Pages\\WorkOrdersPage.xaml",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Pages\\WorkOrdersPage.xaml",
               "RelativeToolTip": "Work\\Views\\Pages\\WorkOrdersPage.xaml",
               "ViewState": "AgIAABAAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-16T11:31:17.35Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 44,
               "Title": "MockDtos.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Models\\MockDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Models\\MockDtos.cs",
               "RelativeDocumentMoniker": "Work\\Models\\MockDtos.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Models\\MockDtos.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Models\\MockDtos.cs",
               "RelativeToolTip": "Work\\Models\\MockDtos.cs",
               "ViewState": "AgIAABAAAAAAAAAAAABewAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:31:17.222Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -242,55 +234,51 @@
               "DocumentIndex": 37,
               "Title": "dbinspect.csproj",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\dbinspect.csproj",
-              "RelativeDocumentMoniker": "session-state\\dbinspect\\dbinspect.csproj",
+              "RelativeDocumentMoniker": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\dbinspect.csproj",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\dbinspect.csproj",
-              "RelativeToolTip": "session-state\\dbinspect\\dbinspect.csproj",
+              "RelativeToolTip": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\dbinspect.csproj",
               "ViewState": "AgIAAAkAAAAAAAAAAABBwA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-16T11:15:38.269Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
               "DocumentIndex": 36,
               "Title": "ErrorDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Dialogs\\ErrorDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Dialogs\\ErrorDialog.xaml",
               "RelativeDocumentMoniker": "Work\\Views\\Dialogs\\ErrorDialog.xaml",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Dialogs\\ErrorDialog.xaml",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Dialogs\\ErrorDialog.xaml",
               "RelativeToolTip": "Work\\Views\\Dialogs\\ErrorDialog.xaml",
               "ViewState": "AgIAAAUAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-16T11:15:29.685Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 35,
               "Title": "ReportExportService.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\ReportExportService.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\ReportExportService.cs",
               "RelativeDocumentMoniker": "Work\\Services\\ReportExportService.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\ReportExportService.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\ReportExportService.cs",
               "RelativeToolTip": "Work\\Services\\ReportExportService.cs",
               "ViewState": "AgIAAIkAAAAAAAAAAIBJwJcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:15:11.654Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MockServices.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\MockServices.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\MockServices.cs",
               "RelativeDocumentMoniker": "Work\\Services\\MockServices.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\MockServices.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\MockServices.cs",
               "RelativeToolTip": "Work\\Services\\MockServices.cs",
               "ViewState": "AgIAAI0AAAAAAAAAAAAnwL0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T09:46:59.86Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -298,13 +286,12 @@
               "DocumentIndex": 38,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\Program.cs",
-              "RelativeDocumentMoniker": "session-state\\dbinspect\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\Program.cs",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\Program.cs",
-              "RelativeToolTip": "session-state\\dbinspect\\Program.cs",
+              "RelativeToolTip": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\dbinspect\\Program.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAABBwCEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:15:42.003Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
@@ -312,13 +299,12 @@
               "DocumentIndex": 40,
               "Title": "exporttest.csproj",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\exporttest.csproj",
-              "RelativeDocumentMoniker": "session-state\\exporttest\\exporttest.csproj",
+              "RelativeDocumentMoniker": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\exporttest.csproj",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\exporttest.csproj",
-              "RelativeToolTip": "session-state\\exporttest\\exporttest.csproj",
+              "RelativeToolTip": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\exporttest.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-16T11:19:45.788Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
@@ -326,13 +312,12 @@
               "DocumentIndex": 42,
               "Title": "roleinspect.csproj",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\roleinspect.csproj",
-              "RelativeDocumentMoniker": "session-state\\roleinspect\\roleinspect.csproj",
+              "RelativeDocumentMoniker": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\roleinspect.csproj",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\roleinspect.csproj",
-              "RelativeToolTip": "session-state\\roleinspect\\roleinspect.csproj",
+              "RelativeToolTip": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\roleinspect.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-16T11:26:22.773Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
@@ -340,13 +325,12 @@
               "DocumentIndex": 43,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\Program.cs",
-              "RelativeDocumentMoniker": "session-state\\roleinspect\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\Program.cs",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\Program.cs",
-              "RelativeToolTip": "session-state\\roleinspect\\Program.cs",
+              "RelativeToolTip": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\roleinspect\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:26:26.078Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
@@ -354,106 +338,99 @@
               "DocumentIndex": 41,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\Program.cs",
-              "RelativeDocumentMoniker": "session-state\\exporttest\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\Program.cs",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\Program.cs",
-              "RelativeToolTip": "session-state\\exporttest\\Program.cs",
+              "RelativeToolTip": "..\\..\\\u041E\u0442\u0431\u043E\u0440\\Work\\session-state\\exporttest\\Program.cs",
               "ViewState": "AgIAACEAAAAAAAAAAABBwCkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:19:49.46Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
               "DocumentIndex": 39,
               "Title": "WorkOrderCreateDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Dialogs\\WorkOrderCreateDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Dialogs\\WorkOrderCreateDialog.xaml",
               "RelativeDocumentMoniker": "Work\\Views\\Dialogs\\WorkOrderCreateDialog.xaml",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Dialogs\\WorkOrderCreateDialog.xaml",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Dialogs\\WorkOrderCreateDialog.xaml",
               "RelativeToolTip": "Work\\Views\\Dialogs\\WorkOrderCreateDialog.xaml",
               "ViewState": "AgIAAAIAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-16T11:19:19.379Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 30,
               "Title": "ReportsPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Pages\\ReportsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Pages\\ReportsPage.xaml",
               "RelativeDocumentMoniker": "Work\\Views\\Pages\\ReportsPage.xaml",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Pages\\ReportsPage.xaml",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Pages\\ReportsPage.xaml",
               "RelativeToolTip": "Work\\Views\\Pages\\ReportsPage.xaml",
               "ViewState": "AgIAABoAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-16T11:05:48.69Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 31,
               "Title": "DashboardPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Pages\\DashboardPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Pages\\DashboardPage.xaml",
               "RelativeDocumentMoniker": "Work\\Views\\Pages\\DashboardPage.xaml",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Pages\\DashboardPage.xaml",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Pages\\DashboardPage.xaml",
               "RelativeToolTip": "Work\\Views\\Pages\\DashboardPage.xaml",
               "ViewState": "AgIAAAcAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-16T11:05:48.895Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 32,
               "Title": "IAuthService.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\IAuthService.cs",
               "RelativeDocumentMoniker": "Work\\Services\\IAuthService.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\IAuthService.cs",
               "RelativeToolTip": "Work\\Services\\IAuthService.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAEBTwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:05:49.299Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 33,
               "Title": "SchedulePage.xaml",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Pages\\SchedulePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Pages\\SchedulePage.xaml",
               "RelativeDocumentMoniker": "Work\\Views\\Pages\\SchedulePage.xaml",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Pages\\SchedulePage.xaml",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Pages\\SchedulePage.xaml",
               "RelativeToolTip": "Work\\Views\\Pages\\SchedulePage.xaml",
               "ViewState": "AgIAABEAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-16T11:05:49.538Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 34,
               "Title": "ReportPreviewWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Windows\\ReportPreviewWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Windows\\ReportPreviewWindow.xaml",
               "RelativeDocumentMoniker": "Work\\Views\\Windows\\ReportPreviewWindow.xaml",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Windows\\ReportPreviewWindow.xaml",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Windows\\ReportPreviewWindow.xaml",
               "RelativeToolTip": "Work\\Views\\Windows\\ReportPreviewWindow.xaml",
               "ViewState": "AgIAAAoAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-16T11:07:54.711Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 27,
               "Title": "ChangePasswordDialog.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Dialogs\\ChangePasswordDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Dialogs\\ChangePasswordDialog.xaml.cs",
               "RelativeDocumentMoniker": "Work\\Views\\Dialogs\\ChangePasswordDialog.xaml.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Dialogs\\ChangePasswordDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Dialogs\\ChangePasswordDialog.xaml.cs",
               "RelativeToolTip": "Work\\Views\\Dialogs\\ChangePasswordDialog.xaml.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -464,37 +441,35 @@
               "$type": "Document",
               "DocumentIndex": 29,
               "Title": "ReportPreviewWindowViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\ReportPreviewWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\ReportPreviewWindowViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\ReportPreviewWindowViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\ReportPreviewWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\ReportPreviewWindowViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\ReportPreviewWindowViewModel.cs",
               "ViewState": "AgIAAFAAAAAAAAAAAIBJwAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T10:40:02.564Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 28,
               "Title": "MaterialOrderRequestDialogViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\MaterialOrderRequestDialogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\MaterialOrderRequestDialogViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\MaterialOrderRequestDialogViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\MaterialOrderRequestDialogViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\MaterialOrderRequestDialogViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\MaterialOrderRequestDialogViewModel.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAIBWwAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T10:38:48.071Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 25,
               "Title": "AssignTeamDialogViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\AssignTeamDialogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\AssignTeamDialogViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\AssignTeamDialogViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\AssignTeamDialogViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\AssignTeamDialogViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\AssignTeamDialogViewModel.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAABQwAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -505,23 +480,22 @@
               "$type": "Document",
               "DocumentIndex": 24,
               "Title": "ScheduleEntryDialogViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\ScheduleEntryDialogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\ScheduleEntryDialogViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\ScheduleEntryDialogViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\ScheduleEntryDialogViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\ScheduleEntryDialogViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\ScheduleEntryDialogViewModel.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAIBWwAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T10:37:06.137Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 23,
               "Title": "ChangePasswordDialogViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\ChangePasswordDialogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\ChangePasswordDialogViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\ChangePasswordDialogViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\ChangePasswordDialogViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\ChangePasswordDialogViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\ChangePasswordDialogViewModel.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAIBJwAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -532,23 +506,22 @@
               "$type": "Document",
               "DocumentIndex": 26,
               "Title": "WorkOrderCreateDialogViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\WorkOrderCreateDialogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\WorkOrderCreateDialogViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\WorkOrderCreateDialogViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\WorkOrderCreateDialogViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\WorkOrderCreateDialogViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\WorkOrderCreateDialogViewModel.cs",
               "ViewState": "AgIAAHcAAAAAAAAAAABBwAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T10:37:14.092Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\App.xaml.cs",
               "RelativeDocumentMoniker": "Work\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\App.xaml.cs",
               "RelativeToolTip": "Work\\App.xaml.cs",
               "ViewState": "AgIAAF0AAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -559,9 +532,9 @@
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "IDialogService.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\IDialogService.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\IDialogService.cs",
               "RelativeDocumentMoniker": "Work\\Services\\IDialogService.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\IDialogService.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\IDialogService.cs",
               "RelativeToolTip": "Work\\Services\\IDialogService.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAIBWwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -572,9 +545,9 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "Work",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Work.csproj",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Work.csproj",
               "RelativeDocumentMoniker": "Work\\Work.csproj",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Work.csproj",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Work.csproj",
               "RelativeToolTip": "Work\\Work.csproj",
               "ViewState": "AgIAABQAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -585,9 +558,9 @@
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "DbLoadException.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Models\\DbLoadException.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Models\\DbLoadException.cs",
               "RelativeDocumentMoniker": "Work\\Models\\DbLoadException.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Models\\DbLoadException.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Models\\DbLoadException.cs",
               "RelativeToolTip": "Work\\Models\\DbLoadException.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -598,9 +571,9 @@
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "MainWindowViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\MainWindowViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\MainWindowViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\MainWindowViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\MainWindowViewModel.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -611,9 +584,9 @@
               "$type": "Document",
               "DocumentIndex": 14,
               "Title": "Mvvm.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Infrastructure\\Mvvm.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Infrastructure\\Mvvm.cs",
               "RelativeDocumentMoniker": "Work\\Infrastructure\\Mvvm.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Infrastructure\\Mvvm.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Infrastructure\\Mvvm.cs",
               "RelativeToolTip": "Work\\Infrastructure\\Mvvm.cs",
               "ViewState": "AgIAABYAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -624,9 +597,9 @@
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "AsyncLoader.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Infrastructure\\AsyncLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Infrastructure\\AsyncLoader.cs",
               "RelativeDocumentMoniker": "Work\\Infrastructure\\AsyncLoader.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Infrastructure\\AsyncLoader.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Infrastructure\\AsyncLoader.cs",
               "RelativeToolTip": "Work\\Infrastructure\\AsyncLoader.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -637,9 +610,9 @@
               "$type": "Document",
               "DocumentIndex": 20,
               "Title": "TeamsPageViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\TeamsPageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\TeamsPageViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\TeamsPageViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\TeamsPageViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\TeamsPageViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\TeamsPageViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -650,9 +623,9 @@
               "$type": "Document",
               "DocumentIndex": 22,
               "Title": "ReportsPageViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\ReportsPageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\ReportsPageViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\ReportsPageViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\ReportsPageViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\ReportsPageViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\ReportsPageViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -663,9 +636,9 @@
               "$type": "Document",
               "DocumentIndex": 21,
               "Title": "MaterialsPageViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\MaterialsPageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\MaterialsPageViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\MaterialsPageViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\MaterialsPageViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\MaterialsPageViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\MaterialsPageViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -676,23 +649,22 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "DatabaseService.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\DatabaseService.cs",
               "RelativeDocumentMoniker": "Work\\Services\\DatabaseService.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\DatabaseService.cs",
               "RelativeToolTip": "Work\\Services\\DatabaseService.cs",
               "ViewState": "AgIAAKAAAAAAAAAAAABQwL0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T09:59:42.055Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
               "Title": "SchedulePageViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\SchedulePageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\SchedulePageViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\SchedulePageViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\SchedulePageViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\SchedulePageViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\SchedulePageViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -703,9 +675,9 @@
               "$type": "Document",
               "DocumentIndex": 18,
               "Title": "WorkOrdersPageViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\WorkOrdersPageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\WorkOrdersPageViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\WorkOrdersPageViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\WorkOrdersPageViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\WorkOrdersPageViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\WorkOrdersPageViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -716,9 +688,9 @@
               "$type": "Document",
               "DocumentIndex": 17,
               "Title": "EquipmentListPageViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\EquipmentListPageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\EquipmentListPageViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\EquipmentListPageViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\EquipmentListPageViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\EquipmentListPageViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\EquipmentListPageViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -729,9 +701,9 @@
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "DashboardPageViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\DashboardPageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\DashboardPageViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\DashboardPageViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\DashboardPageViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\DashboardPageViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\DashboardPageViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -742,9 +714,9 @@
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "EquipmentEditDialogViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\EquipmentEditDialogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\EquipmentEditDialogViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\EquipmentEditDialogViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\EquipmentEditDialogViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\EquipmentEditDialogViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\EquipmentEditDialogViewModel.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAIBJwAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -755,37 +727,35 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "IDatabaseService.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\IDatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\IDatabaseService.cs",
               "RelativeDocumentMoniker": "Work\\Services\\IDatabaseService.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Services\\IDatabaseService.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Services\\IDatabaseService.cs",
               "RelativeToolTip": "Work\\Services\\IDatabaseService.cs",
               "ViewState": "AgIAABUAAAAAAAAAAABOwBkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T09:59:35.773Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
               "Title": "PageViewModelsMock.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\PageViewModelsMock.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\PageViewModelsMock.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\PageViewModelsMock.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\PageViewModelsMock.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\PageViewModelsMock.cs",
               "RelativeToolTip": "Work\\ViewModels\\PageViewModelsMock.cs",
               "ViewState": "AgIAAM8AAAAAAAAAAEBTwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T10:00:47.225Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
               "Title": "ProfileDialogViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\ProfileDialogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\ProfileDialogViewModel.cs",
               "RelativeDocumentMoniker": "Work\\ViewModels\\ProfileDialogViewModel.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\ViewModels\\ProfileDialogViewModel.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\ViewModels\\ProfileDialogViewModel.cs",
               "RelativeToolTip": "Work\\ViewModels\\ProfileDialogViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -796,9 +766,9 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "LoginWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Windows\\LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Windows\\LoginWindow.xaml",
               "RelativeDocumentMoniker": "Work\\Views\\Windows\\LoginWindow.xaml",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Windows\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Windows\\LoginWindow.xaml",
               "RelativeToolTip": "Work\\Views\\Windows\\LoginWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-16T09:44:02.888Z",
@@ -808,9 +778,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "LoginWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Windows\\LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Windows\\LoginWindow.xaml.cs",
               "RelativeDocumentMoniker": "Work\\Views\\Windows\\LoginWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u041E\u0442\u0431\u043E\u0440\\Work\\Work\\Views\\Windows\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Views\\Windows\\LoginWindow.xaml.cs",
               "RelativeToolTip": "Work\\Views\\Windows\\LoginWindow.xaml.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

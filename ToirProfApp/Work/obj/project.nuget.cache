@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "c/XNzuhoFx0=",
+  "dgSpecHash": "yQVIIg076s4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\Отбор\\Work\\Work\\Work.csproj",
+  "projectFilePath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\toir-prof\\ToirProfApp\\Work\\Work.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Lorie\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\Lorie\\.nuget\\packages\\humanizer.core\\3.0.10\\humanizer.core.3.0.10.nupkg.sha512",

@@ -52,7 +52,7 @@ namespace Work.Views.Windows {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Work;V1.0.0.0;component/views/windows/reportpreviewwindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Work;component/views/windows/reportpreviewwindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Views\Windows\ReportPreviewWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);
